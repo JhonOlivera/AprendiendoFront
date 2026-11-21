@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fdf6ec;
+  color: #3b2a1a;
+}
+
+.encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  background-color: #7a4a21;
+  color: #ffffff;
+}
+
+.marca {
+  margin: 0;
+}
+
+.pedido {
+  margin: 0;
+}
+
+.menu {
+  display: flex;
+  gap: 16px;
+}
+
+.menu a {
+  color: #ffffff;
+}
+
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.producto {
+  padding: 16px;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+main {
+  padding: 24px;
+}
+
+footer {
+  padding: 16px 24px;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .catalogo {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

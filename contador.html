@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contador</title>
+</head>
+<body>
+  <p>Clics: <span id="total">0</span></p>
+  <button id="sumar">Sumar</button>
+
+  <script>
+    const total = document.querySelector('#total');
+    const sumar = document.querySelector('#sumar');
+    let clics = 0;
+
+    sumar.addEventListener('click', () => {
+      clics = clics + 1;
+      total.textContent = clics;
+    });
+  </script>
+</body>
+</html>
