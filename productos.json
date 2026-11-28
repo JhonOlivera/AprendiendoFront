@@ -1,0 +1,7 @@
+[
+  { "nombre": "Almojábana", "precio": 2800, "imagen": "imagenes/almojabana.jpg" },
+  { "nombre": "Pan de yuca", "precio": 2000, "imagen": "imagenes/pan-de-yuca.jpg" },
+  { "nombre": "Mantecada", "precio": 3000, "imagen": "imagenes/mantecada.jpg" },
+  { "nombre": "Roscón de arequipe", "precio": 3500, "imagen": "imagenes/roscon-arequipe.jpg" },
+  { "nombre": "Pan de bono", "precio": 2500, "imagen": "imagenes/pan-de-bono.jpeg" }
+]
