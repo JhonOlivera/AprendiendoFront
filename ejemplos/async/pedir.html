@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pedir datos</title>
+</head>
+<body>
+  <p id="resultado">Esperando…</p>
+
+  <script>
+    const resultado = document.querySelector('#resultado');
+
+    async function cargar() {
+      const respuesta = await fetch('libro.json');
+      const libro = await respuesta.json();
+      resultado.textContent = libro.titulo + ' · ' + libro.autor;
+      console.log('2. Llegó el libro');
+    }
+
+    cargar();
+    console.log('1. Esta línea no esperó');
+  </script>
+</body>
+</html>

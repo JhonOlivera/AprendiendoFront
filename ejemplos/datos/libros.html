@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Libros</title>
+</head>
+<body>
+  <h1>Mis libros</h1>
+  <ul id="lista"></ul>
+  <script>
+    const libros = [
+      { titulo: 'El principito', paginas: 96 },
+      { titulo: 'Cien años de soledad', paginas: 471 },
+      { titulo: 'Don Quijote', paginas: 1250 },
+      { titulo: 'Rayuela', paginas: 600 },
+    ];
+
+    const lista = document.querySelector('#lista');
+
+    libros.forEach((libro) => {
+      const item = document.createElement('li');
+      item.textContent = libro.titulo + ' · ' + libro.paginas + ' páginas';
+      lista.append(item);
+    });
+  </script>
+</body>
+</html>

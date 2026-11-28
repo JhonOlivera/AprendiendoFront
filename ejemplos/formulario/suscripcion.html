@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Suscripción</title>
+</head>
+<body>
+  <form id="suscripcion">
+    <label for="correo">Tu correo</label>
+    <input id="correo" name="correo" type="email" required>
+    <button type="submit">Suscribirme</button>
+  </form>
+  <p id="aviso"></p>
+<script>
+  const formulario = document.querySelector('#suscripcion');
+  const campo = document.querySelector('#correo');
+  const aviso = document.querySelector('#aviso');
+
+  formulario.addEventListener('submit', (evento) => {
+    evento.preventDefault();
+    aviso.textContent = 'Suscrito: ' + campo.value;
+  });
+</script>
+</body>
+</html>

@@ -13,34 +13,27 @@
       <a href="#productos">Productos</a>
       <a href="#contacto">Contacto</a>
     </nav>
-    <p class="pedido">Tu pedido: <span id="contador">0</span> productos</p>
+    <p class="pedido">Tu pedido: <span id="contador">0</span> productos · <span id="total">$ 0</span></p>
   </header>
 
   <main>
     <section id="productos">
       <h2>Nuestros productos</h2>
-      <div class="catalogo">
-        <article class="producto">
-          <h3>Almojábana</h3>
-          <p>$2.500</p>
-          <button class="agregar">Agregar</button>
-        </article>
-        <article class="producto">
-          <h3>Pan de yuca</h3>
-          <p>$2.000</p>
-          <button class="agregar">Agregar</button>
-        </article>
-        <article class="producto">
-          <h3>Mantecada</h3>
-          <p>$3.000</p>
-          <button class="agregar">Agregar</button>
-        </article>
-        <article class="producto">
-          <h3>Roscón de arequipe</h3>
-          <p>$3.500</p>
-          <button class="agregar">Agregar</button>
-        </article>
-      </div>
+      <div class="catalogo"></div>
+    </section>
+
+    <section id="encargo">
+      <h2>Encarga tu pedido</h2>
+      <form class="formulario">
+        <label for="nombre">Tu nombre</label>
+        <input id="nombre" name="nombre" required minlength="3">
+        <label for="celular">Celular</label>
+        <input id="celular" name="celular" type="tel" required pattern="3[0-9]{9}" title="10 dígitos, empieza por 3">
+        <label for="hora">Hora de recogida</label>
+        <input id="hora" name="hora" type="time" required min="06:00" max="19:00">
+        <button type="submit">Encargar</button>
+      </form>
+      <p id="mensaje"></p>
     </section>
   </main>
 
